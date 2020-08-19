@@ -41,6 +41,17 @@ Key | Value Type | Value Meaning
 `"textureSource"` | Texture source | See [Texture Source Definition](#texture-source-definition).
 `"coloredLike"` | String | Namespaced ID of the block to use colors from. Usually used for biome colors.
 
+## Custom Textures
+
+Overlays can use custom textures, but by default, no textures in a resource pack will be loaded unless
+a block or item uses them. Framity provides a way around this: by placing textures in the folder
+`assets/<namespace>/textures/framity`, Framity will force Minecraft to load it
+(replace `<namespace>` with the namespace you want to use for your textures).
+
+### Custom Texture Example
+
+`assets/custom_texture/textures/framity/my_custom_texture.png` would be accessible in an overlay via `custom_texture:my_custom_texture`
+
 ## Parenting
 
 Overlay definitions in resource packs can use parents. With no parent, the only field that is required is `"textureSource"`.
