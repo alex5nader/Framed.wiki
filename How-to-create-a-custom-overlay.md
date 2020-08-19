@@ -5,6 +5,13 @@ pack defines what an overlay looks like.
 
 The location of the JSON files in a datapack and resource pack determine which ones represent the same overlay.
 
+- Datapack overlays follow this path:
+  - `data/<namespace>/framity/overlays/<overlay_name>.json`
+- Resource pack overlays follow this path:
+  - `assets/<namespace>/framity/overlays/<overlay_name>.json`
+
+Replace `<namespace>` and `<overlay_name>` with the namespace and overlay name you want to use.
+
 For example, the file `data/customoverlay/framity/overlays/diamond.json` inside a datapack
 and the file `assets/customoverlay/framity/overlays/diamond.json` inside a resource pack
 both represent parts of the overlay `customoverlay:diamond`.
