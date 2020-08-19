@@ -4,4 +4,4 @@ This wiki documents how to create resource packs and datapacks for various Frami
 
 ## Documentation
 
-- [How to define a custom overlay](https://github.com/alex5nader/framity/wiki/How-to-define-a-custom-overlay)
+- [How to create a custom overlay](https://github.com/alex5nader/framity/wiki/How-to-create-a-custom-overlay)
