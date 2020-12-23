@@ -1,3 +1,5 @@
+# Overview
+
 Overlays are split into both resource packs and datapacks. This is because each overlay
 requires an item, so additional overlays must be defined on the server (resource packs
 are client-side only). The datapack defines what item enables an overlay, and the resource
@@ -6,14 +8,14 @@ pack defines what an overlay looks like.
 The location of the JSON files in a datapack and resource pack determine which ones represent the same overlay.
 
 - Datapack overlays follow this path:
-  - `data/<namespace>/framity/overlays/<overlay_name>.json`
+  - `data/<namespace>/framed/overlays/<overlay_name>.json`
 - Resource pack overlays follow this path:
-  - `assets/<namespace>/framity/overlays/<overlay_name>.json`
+  - `assets/<namespace>/framed/overlays/<overlay_name>.json`
 
 Replace `<namespace>` and `<overlay_name>` with the namespace and overlay name you want to use.
 
-For example, the file `data/customoverlay/framity/overlays/diamond.json` inside a datapack
-and the file `assets/customoverlay/framity/overlays/diamond.json` inside a resource pack
+For example, the file `data/customoverlay/framed/overlays/diamond.json` inside a datapack
+and the file `assets/customoverlay/framed/overlays/diamond.json` inside a resource pack
 both represent parts of the overlay `customoverlay:diamond`.
 
 # Datapack
@@ -51,13 +53,13 @@ Key | Value Type | Value Meaning
 ## Custom Textures
 
 Overlays can use custom textures, but by default, no textures in a resource pack will be loaded unless
-a block or item uses them. Framity provides a way around this: by placing textures in the folder
-`assets/<namespace>/textures/framity`, Framity will force Minecraft to load it
+a block or item uses them. Framed provides a way around this: by placing textures in the folder
+`assets/<namespace>/textures/framed`, Framed will force Minecraft to load it
 (replace `<namespace>` with the namespace you want to use for your textures).
 
 ### Custom Texture Example
 
-`assets/custom_texture/textures/framity/my_custom_texture.png` would be accessible in an overlay via `custom_texture:my_custom_texture`
+`assets/custom_texture/textures/framed/my_custom_texture.png` would be accessible in an overlay via `custom_texture:my_custom_texture`
 
 ## Parenting
 
@@ -113,7 +115,7 @@ ID for the texture to use for the sides of the frame defined by `"sides"`.
 
 ## Examples
 
-`assets/framity/framity/overlays/grass_shaped.json`:
+`assets/framed/framed/overlays/grass_shaped.json`:
 ```json
 {
   "offsets": [
@@ -127,10 +129,10 @@ ID for the texture to use for the sides of the frame defined by `"sides"`.
 }
 ```
 
-`assets/framity/framity/overlays/grass.json`:
+`assets/framed/framed/overlays/grass.json`:
 ```json
 {
-  "parent": "framity:framity/overlays/grass_shaped.json",
+  "parent": "framed:framed/overlays/grass_shaped.json",
   "textureSource": {
     "sided": [
       {
